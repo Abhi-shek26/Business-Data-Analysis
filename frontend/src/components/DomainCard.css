@@ -1,0 +1,41 @@
+.domain-selector-card {
+    background-color: #fff;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 24px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.domain-selector-card:hover {
+    border-color: #adb5bd;
+}
+
+.domain-selector-card.selected {
+    border-color: #007bff;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
+}
+
+.domain-selector-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.domain-selector-card .domain-tag {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-weight: 500;
+}
+
+.domain-selector-card .item-count {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.domain-selector-card .card-description {
+    color: #495057;
+    line-height: 1.5;
+    margin: 0;
+}

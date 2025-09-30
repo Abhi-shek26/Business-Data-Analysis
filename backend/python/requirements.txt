@@ -1,0 +1,18 @@
+# Core AI and Language Model Framework
+langchain
+langchain-openai
+
+# Vector Database for RAG
+faiss-cpu
+
+# Environment Variable Management
+python-dotenv
+
+# API Client for Mistral
+mistralai
+
+# Document Processing
+pandas         # For reading Excel files (.xlsx, .xls)
+openpyxl       # Required by pandas for .xlsx files
+PyMuPDF        # For processing PDF files (the 'fitz' library)
+Pillow         # For handling images created from PDFs

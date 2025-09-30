@@ -1,0 +1,22 @@
+.product-list-card {
+    border: 1px solid transparent;
+    padding: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-left: 4px solid transparent;
+}
+
+.product-list-card:hover {
+    border-color: aqua;
+}
+
+.product-list-card.selected {
+    background-color: #e7f1ff;
+    border-left-color: #007bff;
+}
+
+.product-list-card .product-title { margin: 0 0 8px 0; font-size: 1.05rem; font-weight: 600; }
+.product-list-card .product-description { font-size: 0.9rem; color: #6c757d; margin: 8px 0 0 0; }
+.product-list-card .product-tags { display: flex; gap: 8px; }
+.product-tags .tag-type { font-size: 0.8rem; padding: 3px 8px; border: 1px solid #d1ecf1; border-radius: 10px; font-weight: 500; }
